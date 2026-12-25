@@ -1,4 +1,8 @@
-# Spend It Right
+
+Deepak kumar 
+manshi
+ekta 
+ Spend It Right
 
 Spend It Right is a responsive frontend demo for AI-native creator campaign planning, built with Next.js App Router, TypeScript, Tailwind CSS, Lucide React, and Recharts.
 
